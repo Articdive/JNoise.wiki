@@ -49,7 +49,7 @@ JNoise.newBuilder().fastSimplex(FastSimplexNoiseGenerator.newBuilder().setSeed(1
 
 ## Worley Noise
 ![](https://i.imgur.com/ODoJlZX.png)
-```
+```java
 JNoise.newBuilder().worley(WorleyNoiseGenerator.newBuilder().setSeed(1077).build())
     .scale(1 / 16.0)
     .clamp(0.0, 1.0)
