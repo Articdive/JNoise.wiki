@@ -1,5 +1,3 @@
-# Using Worley Noise to create a colour (biome) map.
-
 We can use Worley Noise to create images that look like this:
 
 ![output](https://user-images.githubusercontent.com/13535885/229455664-1f047950-d214-4c51-94e4-24a09220d783.png)
